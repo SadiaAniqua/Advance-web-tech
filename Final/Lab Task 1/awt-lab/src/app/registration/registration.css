@@ -1,0 +1,109 @@
+.reg-nav {
+  display: flex;
+  gap: 20px;
+  padding: 14px 24px;
+  background: #1e3a8a;
+}
+
+.reg-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.reg-nav a:hover {
+  text-decoration: underline;
+}
+
+.reg-container {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+}
+
+.reg-card {
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.reg-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reg-table th,
+.reg-table td {
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  text-align: left;
+}
+
+.reg-table th {
+  background: #e5e7eb;
+}
+
+.reg-btn {
+  display: inline-block;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #1e3a8a;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.reg-btn:hover {
+  background: #1d4ed8;
+}
+
+.reg-btn.drop {
+  background: #b91c1c;
+}
+
+.full {
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+.seats {
+  color: #15803d;
+}
+
+.msg {
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.msg.success {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.msg.error {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.registered-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.eligible {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.not-eligible {
+  color: #b91c1c;
+  font-weight: bold;
+}
